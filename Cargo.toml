@@ -1,0 +1,16 @@
+[package]
+name = "holdit"
+version = "0.0.0"
+edition = "2024"
+description = "A safety harness for AI agents to prevent catastrophic command execution."
+categories = ["command-line-utilities", "development-tools"]
+keywords = ["ai", "safety", "claude-code", "security", "sandbox"]
+license = "MIT"
+
+exclude = [
+  ".gitignore",
+  ".github",
+  "README.md"
+]
+
+[dependencies]
