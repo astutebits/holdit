@@ -14,3 +14,6 @@ exclude = [
 ]
 
 [dependencies]
+
+[dev-dependencies]
+proptest = "1"
